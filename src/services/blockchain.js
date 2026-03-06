@@ -8,8 +8,8 @@ const ECPair = ECPairFactory(ecc);
 
 // --- RPC URLs ---
 // V IMPORTANT: REPLACE WITH YOUR ACTUAL GETBLOCK API KEY
-const ETH_RPC_URL = 'https://go.getblock.us/81990708e37a492c89af1f1b7a82cb9a';
-export const SOL_RPC_URL = 'https://go.getblock.us/bbcb5a2482ba4a86a3d1e633fcdb36fe';
+const ETH_RPC_URL = 'https://go.getblock.us/a5cee4ed35934a77b9198fd8946506c1';
+export const SOL_RPC_URL = 'https://go.getblock.us/be5de0cd443d4809b95d3657df7ebc37';
 
 // --- Balance Fetching ---
 export async function getEthBalance(address) {
